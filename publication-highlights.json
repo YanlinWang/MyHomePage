@@ -6,6 +6,13 @@
       "zh": "软件智能体与仓库级开发",
       "papers": [
         {
+          "paper": "SWE-Prime:",
+          "venue": "AAAI 2027 (accepted)",
+          "url": "https://arxiv.org/abs/2608.27449",
+          "en": "SWE-Prime studies how selecting useful trajectories and segments can improve software agents with less training data.",
+          "zh": "SWE-Prime 研究如何筛选有用的训练轨迹与片段，以更少的训练数据提升软件智能体的表现。"
+        },
+        {
           "paper": "SWE Data Construction, Automatically!",
           "venue": "FSE 2026",
           "url": "https://doi.org/10.1145/3797119",

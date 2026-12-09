@@ -1,6 +1,14 @@
 # Note: * for corresponding author, \# for equal contribution
 
+=== 2027
+- *SWE-Prime: Fewer Trajectories, Better Performance* (*AAAI 2027, accepted, CCF-A*) \[[https://arxiv.org/abs/2608.27449 preprint] \]
+  Dewu Zheng, Ruizhe Ye, Yanlin Wang\*, Yang Ye, Hongyu Zhang, Ensheng Shi, Xilin Liu, Yuchi Ma, Jianxing Yu, Zibin Zheng.
+- *MindProbe: Routing-Dynamics Hallucination Detection in Mixture-of-Experts Language Models* (*AAAI 2027, accepted, CCF-A*)
+  Yuhui Zhou, Yanlin Wang, Tao Zhang.
+
 === 2026
+- *AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization* (*arXiv 2026*) \[[https://arxiv.org/abs/2612.09625 preprint]\]
+  Huawei Code Model Team: Bin Wang, Bin Yu, Bing Wang, Chao Gao, Chongjian Yue, Chunsheng Deng, Dewu Zheng, Dongxu Wang, Ensheng Shi, Haoyang Xie, Hongtao Yu, Jian Dong, Jiarui Yang, Jingyuan Tan, Jinpeng Huang, Meishan Zhang, Mian Wu, Pan Qin, Peiming Guo, Qidong Zhang, Runqing Tang, Yangqing Fu, Yanlin Wang, Yuchi Ma, Yuna Xu, Zhaojie Hou, Zheng Zhu, Zhihang Lu, Zhihong Zhu, Ziwen Xie, Zixiang Lu.
 - *RSI-Prime: Training Models to Train Models* \[[https://arxiv.org/abs/2611.23138 preprint] \]
   Dewu Zheng, Yang Ye, Hongyu Zhang, Jun Yu, Yanlin Wang\*.
 - *Knowledge-Centric Automated Issue Resolution: A Systematic Survey and Taxonomy* (*arXiv 2026*) \[[https://arxiv.org/abs/2611.18569 preprint]\]
@@ -19,8 +27,6 @@
   Kefeng Duan, Dewu Zheng, Yanlin Wang\*, Xiwen Wang, Ensheng Shi, Xilin Liu, Yuchi Ma, Jiachi Chen, Mingwei Liu, Zibin Zheng.
 - *Adaptive Critical Token-Aware Retrieval for Repository-Level Code Generation* \[[https://arxiv.org/abs/2609.01601 preprint] \]
   Kefeng Duan\#, Dewu Zheng\#, Yanlin Wang\*, Terry Yue Zhuo, Mingwei Liu, Jianxing Yu, Jiachi Chen, Ensheng Shi, Xilin Liu, Yuchi Ma, Zibin Zheng.
-- *SWE-Prime: Fewer Trajectories, Better Performance* \[[https://arxiv.org/abs/2608.27449 preprint] \]
-  Dewu Zheng, Ruizhe Ye, Yanlin Wang\*, Yang Ye, Hongyu Zhang, Ensheng Shi, Xilin Liu, Yuchi Ma, Jianxing Yu, Zibin Zheng.
 - *From Static to Dynamic: Benchmarking Real-World Code Review with MCR-Bench* (*ISSTA 2026, CCF-A*) \[[https://doi.org/10.1145/3832219 paper]\] \[[https://arxiv.org/abs/2608.27442 preprint] \]
   Dewu Zheng, Yanlin Wang\*, Xiwen Wang, Kefeng Duan, Hongyu Zhang, Xilin Liu, Yuchi Ma, Zibin Zheng.
 - *PhoenixRepair: Rethinking Repair Strategy Exploration in Software Agents* \[[https://arxiv.org/abs/2607.18859 preprint] \]
@@ -231,7 +237,7 @@
   International Conference on Computational Linguistics, Language Resources and Evaluation. (*LREC-COLING 2024, CCF-B*)
   \n {{<small class="arxiv-title" lang="en">arXiv v1: <a href="https://arxiv.org/abs/2208.11271v1">Long Code for Code Search</a></small>}}
   \n {{<small class="arxiv-title" lang="en">arXiv v2: <a href="https://arxiv.org/abs/2208.11271v2">Split, Encode and Aggregate for Long Code Search</a></small>}}
-- *MoonBit: Explore the Design of an AI-Friendly Programming Language.* In LLM4Code Workshop 2024.
+- *MoonBit: Explore the Design of an AI-Friendly Programming Language.* (*LLM4Code Workshop 2024*)
   Haoxiang Fei, Yu Zhang, Hongbo Zhang, Yanlin Wang, Qing Liu \n
 - *KADEL: Knowledge-Aware Denoising Learning for Commit Message Generation.* \[[https://arxiv.org/abs/2401.08376 pdf] \]
   Wei Tao, Yucheng Zhou, Yanlin Wang\*, Hongyu Zhang, Haofen Wang, Wenqiang Zhang\* \n

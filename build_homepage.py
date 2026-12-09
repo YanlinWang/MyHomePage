@@ -60,7 +60,14 @@ def publication_highlights(bibliography, language):
 
 
 def publication_list(year, entries):
-    return f'<ul role="list" aria-labelledby="pub-{year}">\n' + "".join(entries) + "</ul>"
+    # The bibliography uses (<b>Venue Year, optional status/rank</b>)
+    # for conference and journal metadata, including in older multiline entries.
+    items = re.sub(
+        r'\(<b>(?!(?:arxiv|preprint|submitted|under review)\b)([^<,()]*\b(?:19|20)\d{2}\b[^<,()]*)(?=,|</b>\))',
+        r'(<b><span class="publication-venue">\1</span>',
+        "".join(entries), flags=re.IGNORECASE,
+    )
+    return f'<ul role="list" aria-labelledby="pub-{year}">\n{items}</ul>'
 
 
 def publication_preview(match, colon):

@@ -8,7 +8,7 @@
   <a href="#publications">论文</a>
   <a href="#news">动态</a>
   <a href="#projects">项目</a>
-  <a href="#recruitment">招生</a>
+  <a href="#recruitment">招聘与招生</a>
   <a href="#service">学术服务</a>
   <a class="language-switch" href="index.html" lang="en" hreflang="en">English</a>
 </nav>
@@ -20,7 +20,7 @@
     <p>聚焦大模型、智能体与可信人工智能，探索具备推理、记忆、工具使用和自主协作能力的新一代智能系统，应用场景为软件智能体、问答、具身智能等。</p>
     <p class="meta">本科毕业于浙江大学，在香港大学师从 <a href="https://i.cs.hku.hk/~bruno/">Bruno C. d. S. Oliveira</a> 教授，获计算机科学博士学位。2019 至 2022 年在微软工作，合作导师为<a href="https://www.microsoft.com/en-us/research/people/dongmeiz/">张冬梅</a>和<a href="https://www.microsoft.com/en-us/research/people/shihan/">韩石</a>。2022 年加入中山大学软件工程学院。</p>
 <p>邮箱: <a href="mailto:yanlin-wang@outlook.com">yanlin-wang@outlook.com</a></p>
-<p>其他：<a href="https://scholar.google.com/citations?hl=en&amp;user=xSCoImAAAAAJ">Google Scholar</a>（总引用量 9,532）　<a href="https://sse.sysu.edu.cn/teacher/329">学院主页</a>　<a href="https://dblp.org/pid/41/3458-1.html">DBLP</a>　<a href="https://orcid.org/0000-0001-7761-7269">ORCID</a></p>
+<p>其他：<a href="https://scholar.google.com/citations?hl=en&amp;user=xSCoImAAAAAJ">Google Scholar</a>（总引用量 9,793）　<a href="https://sse.sysu.edu.cn/teacher/329">学院主页</a>　<a href="https://dblp.org/pid/41/3458-1.html">DBLP</a>　<a href="https://orcid.org/0000-0001-7761-7269">ORCID</a></p>
 <!--
 <a href="https://dl.acm.org/profile/99658990559">ACM Digital Library</a>
 <a href="https://ieeexplore.ieee.org/author/37089156604">IEEE Xplore</a>
@@ -32,147 +32,142 @@
 </header>
 
 <section class="section-block" id="research">
-  <h2>研究方向</h2>
+  <h2>研究主线</h2>
   <article class="direction" id="agents">
     <img alt="" class="direction-art" height="80" src="pic/research/agents.webp" width="80"/>
     <div class="direction-text">
-      <h3>大模型智能体与自主学习</h3>
-      <ul class="topic-list">
-        <li>
-          <strong class="subtopic">记忆、协作与修复</strong>
-          <a aria-label="MemoryBank: Enhancing Large Language Models with Long-Term Memory (AAAI'24)" class="short-ref" href="https://arxiv.org/abs/2305.10250" title="MemoryBank: Enhancing Large Language Models with Long-Term Memory (AAAI'24)">[MemoryBank, AAAI'24]</a>
-          <a aria-label="MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution (NeurIPS'24)" class="short-ref" href="https://doi.org/10.52202/079017-1647" title="MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution (NeurIPS'24)">[MAGIS, NeurIPS'24]</a>
-          <a aria-label="MicroAgent: Context-Augmented Multi-agent Framework for Automatic Microservice Decomposition (ASE'26)" class="short-ref" href="https://doi.org/10.1145/3832783.3834441" title="MicroAgent: Context-Augmented Multi-agent Framework for Automatic Microservice Decomposition (ASE'26)">[MicroAgent, ASE'26]</a>
-          <a aria-label="AdverIntent-Agent: Adversarial Reasoning for Repair Based on Inferred Program Intent (ISSTA'25)" class="short-ref" href="https://doi.org/10.1145/3728939" title="AdverIntent-Agent: Adversarial Reasoning for Repair Based on Inferred Program Intent (ISSTA'25)">[AdverIntent-Agent, ISSTA'25]</a>
-          <a aria-label="PhoenixRepair: Rethinking Repair Strategy Exploration in Software Agents (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2607.18859" title="PhoenixRepair: Rethinking Repair Strategy Exploration in Software Agents (arXiv'26)">[PhoenixRepair, arXiv'26]</a>
-        </li>
-        <li>
-          <strong class="subtopic">仓库级生成与检索</strong>
-          <a aria-label="RLCoder: Reinforcement Learning for Repository-Level Code Completion (ICSE'25)" class="short-ref" href="https://arxiv.org/abs/2407.19487" title="RLCoder: Reinforcement Learning for Repository-Level Code Completion (ICSE'25)">[RLCoder, ICSE'25]</a>
-          <a aria-label="AlignCoder: Aligning Retrieval with Target Intent for Repository-Level Code Completion (ASE'25)" class="short-ref" href="https://conf.researchr.org/details/ase-2025/ase-2025-papers/34/AlignCoder-Aligning-Retrieval-with-Target-Intent-for-Repository-Level-Code-Completio" title="AlignCoder: Aligning Retrieval with Target Intent for Repository-Level Code Completion (ASE'25)">[AlignCoder, ASE'25]</a>
-          <a aria-label="RepoMinCoder: Improving Repository-Level Code Generation Based on Information Loss Screening (Internetware'24)" class="short-ref" href="https://doi.org/10.1145/3671016.3674819" title="RepoMinCoder: Improving Repository-Level Code Generation Based on Information Loss Screening (Internetware'24)">[RepoMinCoder, Internetware'24]</a>
-          <a aria-label="From Logical to Computational Sparsity: Structure-Aware Block-Sparse Attention for Long-Code Completion (ACL'26)" class="short-ref" href="https://aclanthology.org/2026.acl-long.1189/" title="From Logical to Computational Sparsity: Structure-Aware Block-Sparse Attention for Long-Code Completion (ACL'26)">[SabreCoder, ACL'26]</a>
-          <a aria-label="Adaptive Critical Token-Aware Retrieval for Repository-Level Code Generation (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2609.01601" title="Adaptive Critical Token-Aware Retrieval for Repository-Level Code Generation (arXiv'26)">[ACToR, arXiv'26]</a>
-          <a aria-label="WebDesignIter: Co-Evolving Design Knowledge for Repository-Level Front-End Code Generation (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2607.10621" title="WebDesignIter: Co-Evolving Design Knowledge for Repository-Level Front-End Code Generation (arXiv'26)">[WebDesignIter, arXiv'26]</a>
-        </li>
-        <li>
-          <strong class="subtopic">经验学习与智能体训练</strong>
-          <a aria-label="SWE Data Construction, Automatically! (FSE'26)" class="short-ref" href="https://doi.org/10.1145/3797119" title="SWE Data Construction, Automatically! (FSE'26)">[SWE-Factory, FSE'26]</a>
-          <a aria-label="SWE-Prime: Fewer Trajectories, Better Performance (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2608.27449" title="SWE-Prime: Fewer Trajectories, Better Performance (arXiv'26)">[SWE-Prime, arXiv'26]</a>
-          <a aria-label="EvoGuard: Mitigating Degradation in Online Skill Evolution (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2611.06444" title="EvoGuard: Mitigating Degradation in Online Skill Evolution (arXiv'26)">[EvoGuard, arXiv'26]</a>
-          <a aria-label="RSI-Prime: Training Models to Train Models (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2611.23138" title="RSI-Prime: Training Models to Train Models (arXiv'26)">[RSI-Prime, arXiv'26]</a>
-        </li>
-      </ul>
+      <h3><span class="section-marker">①</span> 智能体的推理、记忆与协作</h3>
+      <p class="direction-summary">研究智能体如何利用长期记忆、跨文件上下文和多智能体协作，完成代码补全、问题定位与修复。</p>
+      <p class="direction-refs">
+        <a aria-label="MemoryBank: Enhancing Large Language Models with Long-Term Memory (AAAI'24)" class="short-ref" href="https://arxiv.org/abs/2305.10250" title="MemoryBank: Enhancing Large Language Models with Long-Term Memory (AAAI'24)">[MemoryBank, AAAI'24]</a>
+        <a aria-label="MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution (NeurIPS'24)" class="short-ref" href="https://doi.org/10.52202/079017-1647" title="MAGIS: LLM-Based Multi-Agent Framework for GitHub Issue Resolution (NeurIPS'24)">[MAGIS, NeurIPS'24]</a>
+        <a aria-label="RLCoder: Reinforcement Learning for Repository-Level Code Completion (ICSE'25)" class="short-ref" href="https://arxiv.org/abs/2407.19487" title="RLCoder: Reinforcement Learning for Repository-Level Code Completion (ICSE'25)">[RLCoder, ICSE'25]</a>
+        <a aria-label="AdverIntent-Agent: Adversarial Reasoning for Repair Based on Inferred Program Intent (ISSTA'25)" class="short-ref" href="https://doi.org/10.1145/3728939" title="AdverIntent-Agent: Adversarial Reasoning for Repair Based on Inferred Program Intent (ISSTA'25)">[AdverIntent-Agent, ISSTA'25]</a>
+        <a aria-label="PhoenixRepair: Rethinking Repair Strategy Exploration in Software Agents (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2607.18859" title="PhoenixRepair: Rethinking Repair Strategy Exploration in Software Agents (arXiv'26)">[PhoenixRepair, arXiv'26]</a>
+      </p>
+    </div>
+  </article>
+  <article class="direction" id="model-training">
+    <img alt="" class="direction-art" height="80" src="pic/research/training.webp" width="80"/>
+    <div class="direction-text">
+      <h3><span class="section-marker">②</span> 大模型训练与经验学习</h3>
+      <p class="direction-summary">研究如何用代码和任务轨迹训练模型，利用执行反馈改进生成结果，并减少推理中的冗余计算。</p>
+      <p class="direction-refs">
+        <a aria-label="UniXcoder: Unified Cross-Modal Pre-training for Code Representation (ACL'22)" class="short-ref" href="https://aclanthology.org/2022.acl-long.499/" title="UniXcoder: Unified Cross-Modal Pre-training for Code Representation (ACL'22)">[UniXcoder, ACL'22]</a>
+        <a aria-label="When to Stop? Towards Efficient Code Generation in LLMs with Excess Token Prevention (ISSTA'24)" class="short-ref" href="https://doi.org/10.1145/3650212.3680343" title="When to Stop? Towards Efficient Code Generation in LLMs with Excess Token Prevention (ISSTA'24)">[CodeFast, ISSTA'24]</a>
+        <a aria-label="SWE Data Construction, Automatically! (FSE'26)" class="short-ref" href="https://doi.org/10.1145/3797119" title="SWE Data Construction, Automatically! (FSE'26)">[SWE-Factory, FSE'26]</a>
+        <a aria-label="SWE-Prime: Fewer Trajectories, Better Performance (AAAI'27)" class="short-ref" href="https://arxiv.org/abs/2608.27449" title="SWE-Prime: Fewer Trajectories, Better Performance (AAAI'27)">[SWE-Prime, AAAI'27]</a>
+        <a aria-label="RSI-Prime: Training Models to Train Models (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2611.23138" title="RSI-Prime: Training Models to Train Models (arXiv'26)">[RSI-Prime, arXiv'26]</a>
+        <a aria-label="AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2612.09625" title="AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization (arXiv'26)">[AscendLLM, arXiv'26]</a>
+        <a aria-label="Visually-Guided Policy Optimization for Multimodal Reasoning (ACL'26)" class="short-ref" href="https://aclanthology.org/2026.acl-long.301/" title="Visually-Guided Policy Optimization for Multimodal Reasoning (ACL'26)">[VGPO, ACL'26]</a>
+      </p>
     </div>
   </article>
   <article class="direction" id="trustworthy-models">
     <img alt="" class="direction-art" height="80" src="pic/research/evaluation.webp" width="80"/>
     <div class="direction-text">
-      <h3>大模型训练、评测与可信安全</h3>
-      <ul class="topic-list">
-        <li>
-          <strong class="subtopic">代码表示与训练</strong>
-          <a aria-label="UniXcoder: Unified Cross-Modal Pre-training for Code Representation (ACL'22)" class="short-ref" href="https://aclanthology.org/2022.acl-long.499/" title="UniXcoder: Unified Cross-Modal Pre-training for Code Representation (ACL'22)">[UniXcoder, ACL'22]</a>
-          <a aria-label="CoCoSoDa: Effective Contrastive Learning for Code Search (ICSE'23)" class="short-ref" href="https://dl.acm.org/doi/abs/10.1109/ICSE48619.2023.00185" title="CoCoSoDa: Effective Contrastive Learning for Code Search (ICSE'23)">[CoCoSoDa, ICSE'23]</a>
-          <a aria-label="YODA: Teacher-Student Progressive Learning for Language Models (arXiv'24)" class="short-ref" href="https://arxiv.org/abs/2401.15670" title="YODA: Teacher-Student Progressive Learning for Language Models (arXiv'24)">[YODA, arXiv'24]</a>
-          <a aria-label="Large Language Models Are Qualified Benchmark Builders: Rebuilding Pre-Training Datasets for Advancing Code Intelligence Tasks (ICPC'25)" class="short-ref" href="https://doi.org/10.1109/ICPC66645.2025.00038" title="Large Language Models Are Qualified Benchmark Builders: Rebuilding Pre-Training Datasets for Advancing Code Intelligence Tasks (ICPC'25)">[Benchmark Builders, ICPC'25]</a>
-          <a aria-label="Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning (AAAI'26)" class="short-ref" href="https://doi.org/10.1609/aaai.v40i38.40471" title="Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning (AAAI'26)">[CL4D, AAAI'26]</a>
-          <a aria-label="EffiReasonTrans: RL-Optimized Reasoning for Code Translation (TSE'26)" class="short-ref" href="https://doi.org/10.1109/tse.2026.3693795" title="EffiReasonTrans: RL-Optimized Reasoning for Code Translation (TSE'26)">[EffiReasonTrans, TSE'26]</a>
-        </li>
-        <li>
-          <strong class="subtopic">能力与过程评测</strong>
-          <a aria-label="AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models (NAACL Findings'24)" class="short-ref" href="https://doi.org/10.18653/v1/2024.findings-naacl.149" title="AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models (NAACL Findings'24)">[AGIEval, NAACL Findings'24]</a>
-          <a aria-label="Top General Performance = Top Domain Performance? DomainCodeBench: A Multi-domain Code Generation Benchmark (ICSE'26)" class="short-ref" href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/229/Top-General-Performance-Top-Domain-Performance-DomainCodeBench-A-Multi-domain-Cod" title="Top General Performance = Top Domain Performance? DomainCodeBench: A Multi-domain Code Generation Benchmark (ICSE'26)">[DomainCodeBench, ICSE'26]</a>
-          <a aria-label="From Conversation to Evaluation: Benchmarking LLMs on Development Knowledge via SimpleDevQA (ACL Findings'26)" class="short-ref" href="https://aclanthology.org/2026.findings-acl.1877/" title="From Conversation to Evaluation: Benchmarking LLMs on Development Knowledge via SimpleDevQA (ACL Findings'26)">[SimpleDevQA, ACL Findings'26]</a>
-          <a aria-label="RepoReasoner: Evaluating Repository-Level Code Reasoning Ability of Long-Context Language Models (FSE'26)" class="short-ref" href="https://doi.org/10.1145/3808131" title="RepoReasoner: Evaluating Repository-Level Code Reasoning Ability of Long-Context Language Models (FSE'26)">[RepoReasoner, FSE'26]</a>
-          <a aria-label="From Static to Dynamic: Benchmarking Real-World Code Review with MCR-Bench (ISSTA'26)" class="short-ref" href="https://doi.org/10.1145/3832219" title="From Static to Dynamic: Benchmarking Real-World Code Review with MCR-Bench (ISSTA'26)">[MCR-Bench, ISSTA'26]</a>
-          <a aria-label="Efficient SWE Agent Benchmarking via Trajectory-Aware Evaluation (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2609.01603" title="Efficient SWE Agent Benchmarking via Trajectory-Aware Evaluation (arXiv'26)">[PTA-IRT, arXiv'26]</a>
-          <a aria-label="FeedbackEval: A Benchmark for Evaluating Large Language Models in Feedback-Driven Code Repair Tasks (arXiv'25)" class="short-ref" href="https://arxiv.org/abs/2504.06939" title="FeedbackEval: A Benchmark for Evaluating Large Language Models in Feedback-Driven Code Repair Tasks (arXiv'25)">[FeedbackEval, arXiv'25]</a>
-        </li>
-        <li>
-          <strong class="subtopic">代码可靠性与安全</strong>
-          <a aria-label="LLM Hallucinations in Practical Code Generation: Phenomena, Mechanism, and Mitigation (ISSTA'25)" class="short-ref" href="https://doi.org/10.1145/3728894" title="LLM Hallucinations in Practical Code Generation: Phenomena, Mechanism, and Mitigation (ISSTA'25)">[Code Hallucinations, ISSTA'25]</a>
-          <a aria-label="Beyond Functional Correctness: Investigating Coding Style Inconsistencies in Large Language Models (FSE'25)" class="short-ref" href="https://doi.org/10.1145/3715749" title="Beyond Functional Correctness: Investigating Coding Style Inconsistencies in Large Language Models (FSE'25)">[Coding Style, FSE'25]</a>
-          <a aria-label="RMCBench: Benchmarking Large Language Models’ Resistance to Malicious Code (ASE'24)" class="short-ref" href="https://doi.org/10.1145/3691620.3695480" title="RMCBench: Benchmarking Large Language Models’ Resistance to Malicious Code (ASE'24)">[RMCBench, ASE'24]</a>
-          <a aria-label="RealSec-bench: A Benchmark for Evaluating Secure Code Generation in Real-World Repositories (ACL Findings'26)" class="short-ref" href="https://aclanthology.org/2026.findings-acl.1786/" title="RealSec-bench: A Benchmark for Evaluating Secure Code Generation in Real-World Repositories (ACL Findings'26)">[RealSec-bench, ACL Findings'26]</a>
-          <a aria-label="MCGMark: An Encodable and Robust Online Watermark for Tracing LLM-Generated Malicious Code (TOSEM'26)" class="short-ref" href="https://doi.org/10.1145/3846177" title="MCGMark: An Encodable and Robust Online Watermark for Tracing LLM-Generated Malicious Code (TOSEM'26)">[MCGMark, TOSEM'26]</a>
-          <a aria-label="SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2609.04167" title="SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents (arXiv'26)">[SWE-Gate, arXiv'26]</a>
-        </li>
-      </ul>
+      <h3><span class="section-marker">③</span> 模型与智能体的评测、可靠性与安全</h3>
+      <p class="direction-summary">评测模型的推理过程和智能体的任务结果，研究如何发现功能测试难以覆盖的缺陷及代码生成中的安全风险。</p>
+      <p class="direction-refs">
+        <a aria-label="AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models (NAACL Findings'24)" class="short-ref" href="https://doi.org/10.18653/v1/2024.findings-naacl.149" title="AGIEval: A Human-Centric Benchmark for Evaluating Foundation Models (NAACL Findings'24)">[AGIEval, NAACL Findings'24]</a>
+        <a aria-label="RepoReasoner: Evaluating Repository-Level Code Reasoning Ability of Long-Context Language Models (FSE'26)" class="short-ref" href="https://doi.org/10.1145/3808131" title="RepoReasoner: Evaluating Repository-Level Code Reasoning Ability of Long-Context Language Models (FSE'26)">[RepoReasoner, FSE'26]</a>
+        <a aria-label="ArkRepoBench: A Repository-Level Code Completion Benchmark for HarmonyOS Development (ACL Findings'26)" class="short-ref" href="https://aclanthology.org/2026.findings-acl.969/" title="ArkRepoBench: A Repository-Level Code Completion Benchmark for HarmonyOS Development (ACL Findings'26)">[ArkRepoBench, ACL Findings'26]</a>
+        <a aria-label="From Static to Dynamic: Benchmarking Real-World Code Review with MCR-Bench (ISSTA'26)" class="short-ref" href="https://doi.org/10.1145/3832219" title="From Static to Dynamic: Benchmarking Real-World Code Review with MCR-Bench (ISSTA'26)">[MCR-Bench, ISSTA'26]</a>
+        <a aria-label="SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents (arXiv'26)" class="short-ref" href="https://arxiv.org/abs/2609.04167" title="SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents (arXiv'26)">[SWE-Gate, arXiv'26]</a>
+        <a aria-label="RealSec-bench: A Benchmark for Evaluating Secure Code Generation in Real-World Repositories (ACL Findings'26)" class="short-ref" href="https://aclanthology.org/2026.findings-acl.1786/" title="RealSec-bench: A Benchmark for Evaluating Secure Code Generation in Real-World Repositories (ACL Findings'26)">[RealSec-bench, ACL Findings'26]</a>
+      </p>
     </div>
   </article>
-  <article class="direction" id="embodied-intelligence">
-    <img alt="" class="direction-art" height="80" src="pic/research/embodied.webp" width="80"/>
-    <div class="direction-text">
-      <h3 id="embodied-science">具身智能</h3>
-      <ul class="topic-list">
-        <li>
-          <strong class="subtopic">视觉感知与多模态推理基础</strong>
-          <a aria-label="Visually-Guided Policy Optimization for Multimodal Reasoning (ACL'26)" class="short-ref" href="https://aclanthology.org/2026.acl-long.301/" title="Visually-Guided Policy Optimization for Multimodal Reasoning (ACL'26)">[VGPO, ACL'26]</a>
-          <a aria-label="OmniGIRL: A Multilingual and Multimodal Benchmark for GitHub Issue Resolution (ISSTA'25)" class="short-ref" href="https://arxiv.org/abs/2505.04606" title="OmniGIRL: A Multilingual and Multimodal Benchmark for GitHub Issue Resolution (ISSTA'25)">[OmniGIRL, ISSTA'25]</a>
-        </li>
-      </ul>
-    </div>
+</section>
+
+<section class="section-block application-areas" id="applications" aria-labelledby="applications-title">
+  <h2 id="applications-title">代表性应用场景</h2>
+  <article class="application-area" id="software-development">
+    <h3><span class="section-marker">A</span> 软件开发与维护</h3>
+    <p class="area-focus">我们研究如何让开发者与智能体协作，在真实软件仓库中编写、理解、评审和维护代码。</p>
+    <p class="area-outcomes"><a href="https://doi.org/10.1145/3650212.3680343">CodeFast (ISSTA'24)</a> 获 <span class="impact-note">ACM SIGSOFT 杰出论文奖</span>。<a href="https://aclanthology.org/2022.acl-long.499/">UniXcoder (ACL'22)</a> <span class="impact-note">被引逾 1,500 次</span>（Google Scholar，2026 年 11 月），并被 <a href="https://github.com/qdrant/demo-code-search#why-this-was-rebuilt">Qdrant</a> 的早期代码搜索演示和 <a href="https://doi.org/10.1145/3643770">Athena (FSE'24)</a> 的代码变更影响分析研究采用。其他代表作包括仓库级开发与评审的 <a href="https://doi.org/10.1109/ICSE55347.2025.00014">RLCoder (ICSE'25)</a>、<a href="https://doi.org/10.1145/3808131">RepoReasoner (FSE'26)</a>、<a href="https://doi.org/10.1145/3832219">MCR-Bench (ISSTA'26)</a>，以及面向软件智能体的 <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d1f02132ef51602adf07000ca5b6138-Abstract-Conference.html">MAGIS (NeurIPS'24)</a>、<a href="https://doi.org/10.1145/3797119">SWE-Factory (FSE'26)</a> 和 <a href="https://arxiv.org/abs/2608.27449">SWE-Prime (AAAI'27，已录用)</a>。</p>
   </article>
-  <aside class="explore" id="ai-for-science" aria-labelledby="explore-title">
-    <h3 id="explore-title">探索方向</h3>
-    <span class="explore-name" lang="en">AI4Science</span>
-  </aside>
+  <article class="application-area" id="harmonyos">
+    <h3><span class="section-marker">B</span> 鸿蒙生态</h3>
+    <p class="area-focus">我们关注如何让代码模型掌握鸿蒙的语言、API 和工程约束，支持应用开发与系统软件迁移。</p>
+    <p class="area-outcomes"><a href="https://doi.org/10.1145/3808133">APIKG4Syn (FSE'26)</a> 和 <a href="https://aclanthology.org/2026.findings-acl.969/">ArkRepoBench (ACL Findings'26)</a> 覆盖鸿蒙代码生成与跨文件补全，后者收录了 20 个鸿蒙官方仓库的 7,519 个样例。<a href="https://arxiv.org/abs/2603.02617">His2Trans</a> 将研究拓展到 C 至 Rust 的项目迁移，在 10 个 OpenHarmony 系统模块上取得<span class="result-note">近 95%</span> 的测试通过率。</p>
+  </article>
+  <article class="application-area" id="ascend-computing">
+    <h3><span class="section-marker">C</span> 昇腾 AI 计算</h3>
+    <p class="area-focus">我们研究如何用大模型降低昇腾高性能计算的开发门槛，让开发者更容易写出正确、高效的 NPU 算子。</p>
+    <p class="area-outcomes">在真实 NPU 负载上，<a href="https://arxiv.org/abs/2607.01590">Hawk</a> 生成的算子执行速度最高达到基线的 2.2 倍。<a href="https://arxiv.org/abs/2612.09625">AscendLLM</a> 在昇腾 A3 上通过了 CANNBench 16 个算子的<span class="result-note">全部 320 个测试用例</span>。</p>
+  </article>
+  <article class="application-area" id="embodied-intelligence">
+    <h3><span class="section-marker">D</span> <span id="embodied-science">具身智能</span></h3>
+    <p class="area-focus">我们希望让具身智能体把感知和任务目标转化为可执行程序，在与环境交互时检验并修正自己的行动。</p>
+    <p class="area-outcomes">已有工作为这一方向提供了记忆、感知与技能学习基础。长期记忆工作 <a href="https://doi.org/10.1609/aaai.v38i17.29946">MemoryBank (AAAI'24)</a> <span class="impact-note">被引逾 1,800 次</span>（Google Scholar，2026 年 11 月）。<a href="https://aclanthology.org/2026.acl-long.301/">VGPO (ACL'26)</a> 提升了模型的视觉推理准确率，<a href="https://arxiv.org/abs/2611.06444">EvoGuard</a> 提高了智能体在 ALFWorld 等模拟环境中的任务成功率。</p>
+  </article>
+  <article class="application-area" id="ai-for-science">
+    <h3><span class="section-marker">E</span> 科学智能（AI4Science） <small id="explore-title">探索</small></h3>
+    <p class="area-focus">我们希望让科学智能体通过编写代码、运行模拟和分析数据，把科学假设转化为可复现的计算实验，并据此设计下一轮实验。</p>
+    <p class="area-outcomes">相关工作包括用于自主实验的 <a href="https://arxiv.org/abs/2611.23138">RSI-Prime</a>、用于数学推理评测的 <a href="https://arxiv.org/abs/2508.13003">EvolMathEval</a>，以及用于推理策略选择的 <a href="https://doi.org/10.1016/j.ipm.2024.104052">Adaptive-Solver (IP&amp;M'25)</a>。在自主模型训练基准 PostTrainBench 上，使用 RSI-Prime 训练的 GLM-5.3 相对原模型的总体表现提升<span class="result-note">约 32%</span>。</p>
+  </article>
 </section>
 
 <section class="section-block" id="news">
   <h2>近期动态</h2>
   <ul class="news-list">
+    <li><time datetime="2026-12">2026-12</time> <a href="https://arxiv.org/abs/2612.09625">AscendLLM</a> 预印本发布。模型在后训练中利用算子开发轨迹和执行反馈，学习用 Ascend C 编写和优化昇腾算子。</li>
+    <li><time datetime="2026-12">2026-12</time> <a href="https://arxiv.org/abs/2608.27449">SWE-Prime</a> 和 MindProbe 获 <span class="publication-venue">AAAI 2027</span> 录用。SWE-Prime 研究如何为软件智能体选择训练轨迹，MindProbe 利用路由动态检测混合专家语言模型的幻觉。</li>
     <li><time datetime="2026-11">2026-11</time> <a href="https://arxiv.org/abs/2611.23138">RSI-Prime</a> 预印本发布。数据集记录了七类任务的 350 条训练实验轨迹，用于研究模型如何从实验决策中学习。</li>
+    <li><time datetime="2026-10">2026-10</time> 多轮代码评审基准 <a href="https://doi.org/10.1145/3832219">MCR-Bench</a> 发表于 <span class="publication-venue">ISSTA 2026</span>。</li>
+    <li><time datetime="2026-09">2026-09</time> <a href="https://doi.org/10.1007/s10515-026-00632-x">CodeCritic</a> 发表于期刊 <em><span class="publication-venue">Automated Software Engineering</span></em>，研究如何用大模型评估生成代码的正确性、效率和可读性。预印本 <a href="https://arxiv.org/abs/2609.01601">ACToR</a> 研究仓库级代码生成应当检索哪些上下文。</li>
     <li><time datetime="2026-09">2026-09</time> 软件智能体系列工作围绕<a href="https://arxiv.org/abs/2609.04167">代码评审约束</a>、<a href="https://arxiv.org/abs/2609.01603">轨迹感知评测</a>、<a href="https://arxiv.org/abs/2608.27449">训练轨迹选择</a>和<a href="https://arxiv.org/abs/2607.18859">修复策略探索</a>展开。</li>
-    <li><time datetime="2026-09">2026-09</time> <a href="https://arxiv.org/abs/2609.01601">ACToR</a> 研究仓库级代码生成应当检索哪些上下文。<a href="https://arxiv.org/abs/2608.27442">MCR-Bench</a> 研究多轮代码评审，获 ISSTA 2026 录用。</li>
-    <li><time datetime="2026-07">2026-07</time> <strong>智能体与仓库级推理：</strong>关于<a href="https://doi.org/10.1145/3797119">智能体数据自动构建</a>和<a href="https://arxiv.org/abs/2607.25996">仓库级代码推理</a>的两项工作发表于 FSE 2026。</li>
-    <li><time datetime="2026-07">2026-07</time> <strong>代码大模型：</strong>四项 ACL 2026 工作研究<a href="https://aclanthology.org/2026.acl-long.1189/">高效长代码补全</a>、<a href="https://aclanthology.org/2026.findings-acl.969/">面向鸿蒙的仓库级代码补全</a>、<a href="https://aclanthology.org/2026.findings-acl.1786/">安全代码生成</a>与<a href="https://aclanthology.org/2026.findings-acl.1877/">开发知识评测</a>。</li>
-    <li><time datetime="2026-04">2026-04</time> 三项发表于 ICSE 2026 的工作分别研究<a href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/182/What-to-Retrieve-for-Effective-Retrieval-Augmented-Code-Generation-An-Empirical-Stud">代码生成中的上下文检索</a>、<a href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/229/Top-General-Performance-Top-Domain-Performance-DomainCodeBench-A-Multi-domain-Cod">跨领域代码生成评测</a>和<a href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/241/Knowledge-Matters-Injecting-Project-and-Testing-Knowledge-into-LLM-based-Unit-Test-G">利用项目与测试知识生成单元测试</a>。</li>
-    <li><time datetime="2025-12">2025-12</time> 我们发布了关于<a href="https://arxiv.org/abs/2512.01939">开发者如何使用智能体框架</a>的实证研究。另两项工作分别用测试验证<a href="https://doi.org/10.1109/TSE.2025.3631886">代码搜索结果</a>和评测<a href="https://doi.org/10.1109/TSE.2025.3645056">仓库级代码翻译</a>。</li>
-    <li><time datetime="2025-11">2025-11</time> 三项发表于 ASE 2025 的工作聚焦仓库级代码智能，分别研究<a href="https://conf.researchr.org/details/ase-2025/ase-2025-papers/34/AlignCoder-Aligning-Retrieval-with-Target-Intent-for-Repository-Level-Code-Completio">面向补全意图的检索</a>、<a href="https://conf.researchr.org/details/ase-2025/ase-2025-papers/149/DrainCode-Stealthy-Energy-Consumption-Attacks-on-Retrieval-Augmented-Code-Generation">检索上下文投毒的能耗风险</a>和<a href="https://conf.researchr.org/details/ase-2025/ase-2025-papers/143/RustRepoTrans-Repository-level-Context-Code-Translation-Benchmark-Targeting-Rust">面向 Rust 的仓库级代码翻译</a>。</li>
-    <li><time datetime="2025-06">2025-06</time> 在 ISSTA 和 FSE 2025 发表的工作研究<a href="https://arxiv.org/abs/2505.04606">多语言、多模态的 GitHub 问题解决</a>、<a href="https://conf.researchr.org/details/issta-2025/issta-2025-papers/22/LLM-Hallucinations-in-Practical-Code-Generation-Phenomena-Mechanism-and-Mitigation">实际代码生成中的幻觉</a>，以及<a href="https://arxiv.org/abs/2407.00456">生成代码的风格一致性</a>。</li>
-    <li><time datetime="2025-04">2025-04</time> 发布关于<a href="https://arxiv.org/abs/2504.08734">代码智能中上下文利用</a>的系统性研究。另一项关于<a href="https://arxiv.org/abs/2504.19444">用大模型重建代码预训练数据集</a>的工作获 ICPC 2025 的 ACM SIGSOFT 杰出论文奖。</li>
+    <li><time datetime="2026-08">2026-08</time> 关于<a href="https://www.usenix.org/conference/usenixsecurity26/presentation/shao-zhenzhe">区块链地址误用</a>的研究发表于 <span class="publication-venue">USENIX Security 2026</span>。论文分析了开发者和用户如何误用账户地址，以及这些错误带来的资产风险。</li>
+    <li><time datetime="2026-08">2026-08</time> <a href="https://doi.org/10.1109/TSE.2026.3693795">EffiReasonTrans</a> 刊登于 <span class="publication-venue">IEEE TSE</span> 8 月刊，研究如何用强化学习提升代码翻译的推理效率。</li>
+    <li><time datetime="2026-07">2026-07</time> 两项发表于 <span class="publication-venue">FSE 2026</span> 的工作分别研究<a href="https://doi.org/10.1145/3797119">软件智能体训练数据的自动构建</a>和<a href="https://doi.org/10.1145/3808131">仓库级代码推理的评测</a>。</li>
+    <li><time datetime="2026-07">2026-07</time> <strong>代码大模型：</strong>四项 <span class="publication-venue">ACL 2026</span> 工作研究<a href="https://aclanthology.org/2026.acl-long.1189/">高效长代码补全</a>、<a href="https://aclanthology.org/2026.findings-acl.969/">面向鸿蒙的仓库级代码补全</a>、<a href="https://aclanthology.org/2026.findings-acl.1786/">安全代码生成</a>与<a href="https://aclanthology.org/2026.findings-acl.1877/">开发知识评测</a>。</li>
   </ul>
-  <details class="news-archive"><summary>更早动态（2020–2024）</summary>
+  <details class="news-archive">
+    <summary>更早动态</summary>
     <ul class="news-list">
-      <li><time datetime="2024-12">2024-12</time> 多智能体软件开发框架 <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d1f02132ef51602adf07000ca5b6138-Abstract-Conference.html">MAGIS</a> 发表于 NeurIPS 2024。发布面向真实仓库代码翻译的评测基准 <a href="https://arxiv.org/abs/2412.17744">RepoTransBench</a>。</li>
-      <li><time datetime="2024-09-15">2024-09-15</time> 关于大模型代码生成加速的研究获 ISSTA 2024 的 ACM SIGSOFT 杰出论文奖。</li>
-      <li><time datetime="2024-09-15">2024-09-15</time> 关于识别代码安全问题的研究获 ISSTA 2024 的 ACM SIGSOFT 杰出论文奖。</li>
-      <li><time datetime="2024-07-24">2024-07-24</time> 团队论文获 Internetware 2024 的 ACM SIGSOFT 杰出论文奖。</li>
-      <li><time datetime="2024-07-24">2024-07-24</time> 获 Internetware 2024 杰出审稿人奖。</li>
-      <li><time datetime="2024-07">2024-07</time> 通过减少多余输出加速大模型代码生成的研究获 ISSTA 2024 录用。</li>
-      <li><time datetime="2024-07">2024-07</time> 利用强化学习改进仓库级代码补全的工作 RLCoder 获 ICSE 2025 录用。</li>
-      <li><time datetime="2024-07">2024-07</time> 关于识别 Stack Overflow 代码片段中智能合约安全问题的研究获 ISSTA 2024 录用。</li>
-      <li><time datetime="2024-06">2024-06</time> 教学论文获 CCEC 2024 二等奖。</li>
-      <li><time datetime="2024-02">2024-02</time> 通过分段编码与聚合检索长代码的研究获 COLING 2024 录用。</li>
-      <li><time datetime="2024-01">2024-01</time> 关于生成代码提交消息的工作 KADEL 获 ACM TOSEM 录用。</li>
-      <li><time datetime="2023-12">2023-12</time> 关于文件级代码摘要的工作 SparseCoder 获 SANER 2024 录用。</li>
-      <li><time datetime="2023-12">2023-12</time> 关于增强大模型长期记忆的工作 MemoryBank 获 AAAI 2024 录用。</li>
-      <li><time datetime="2023-07">2023-07</time> 关于恢复软件问题间关联的论文获 ASE 2023 录用。</li>
-      <li><time datetime="2023-06">2023-06</time> 使用 ChatGPT 改进代码搜索的工作获 ICSME 2023 录用。</li>
-      <li><time datetime="2023-05">2023-05</time> 四篇研究论文获 ISSTA 2023 录用。</li>
+      <li><time datetime="2026-04">2026-04</time> 三项发表于 <span class="publication-venue">ICSE 2026</span> 的工作分别研究<a href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/182/What-to-Retrieve-for-Effective-Retrieval-Augmented-Code-Generation-An-Empirical-Stud">代码生成中的上下文检索</a>、<a href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/229/Top-General-Performance-Top-Domain-Performance-DomainCodeBench-A-Multi-domain-Cod">跨领域代码生成评测</a>和<a href="https://conf.researchr.org/details/icse-2026/icse-2026-research-track/241/Knowledge-Matters-Injecting-Project-and-Testing-Knowledge-into-LLM-based-Unit-Test-G">利用项目与测试知识生成单元测试</a>。</li>
+      <li><time datetime="2025-12">2025-12</time> 我们发布了关于<a href="https://arxiv.org/abs/2512.01939">开发者如何使用智能体框架</a>的实证研究。另两项工作分别用测试验证<a href="https://doi.org/10.1109/TSE.2025.3631886">代码搜索结果</a>和评测<a href="https://doi.org/10.1109/TSE.2025.3645056">仓库级代码翻译</a>。</li>
+      <li><time datetime="2025-11">2025-11</time> 三项发表于 <span class="publication-venue">ASE 2025</span> 的工作聚焦仓库级代码智能，分别研究<a href="https://conf.researchr.org/details/ase-2025/ase-2025-papers/34/AlignCoder-Aligning-Retrieval-with-Target-Intent-for-Repository-Level-Code-Completio">面向补全意图的检索</a>、<a href="https://conf.researchr.org/details/ase-2025/ase-2025-papers/149/DrainCode-Stealthy-Energy-Consumption-Attacks-on-Retrieval-Augmented-Code-Generation">检索上下文投毒的能耗风险</a>和<a href="https://conf.researchr.org/details/ase-2025/ase-2025-papers/143/RustRepoTrans-Repository-level-Context-Code-Translation-Benchmark-Targeting-Rust">面向 Rust 的仓库级代码翻译</a>。</li>
+      <li><time datetime="2025-06">2025-06</time> 在 <span class="publication-venue">ISSTA</span> 和 <span class="publication-venue">FSE 2025</span> 发表的工作研究<a href="https://arxiv.org/abs/2505.04606">多语言、多模态的 GitHub 问题解决</a>、<a href="https://conf.researchr.org/details/issta-2025/issta-2025-papers/22/LLM-Hallucinations-in-Practical-Code-Generation-Phenomena-Mechanism-and-Mitigation">实际代码生成中的幻觉</a>，以及<a href="https://arxiv.org/abs/2407.00456">生成代码的风格一致性</a>。</li>
+      <li><time datetime="2025-04">2025-04</time> 发布关于<a href="https://arxiv.org/abs/2504.08734">代码智能中上下文利用</a>的系统性研究。另一项关于<a href="https://arxiv.org/abs/2504.19444">用大模型重建代码预训练数据集</a>的工作获 <span class="publication-venue">ICPC 2025</span> 的 <span class="impact-note">ACM SIGSOFT 杰出论文奖</span>。</li>
+      <li><time datetime="2024-12">2024-12</time> 多智能体软件开发框架 <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d1f02132ef51602adf07000ca5b6138-Abstract-Conference.html">MAGIS</a> 发表于 <span class="publication-venue">NeurIPS 2024</span>。发布面向真实仓库代码翻译的评测基准 <a href="https://arxiv.org/abs/2412.17744">RepoTransBench</a>。</li>
+      <li><time datetime="2024-09-15">2024-09-15</time> 关于大模型代码生成加速的研究获 <span class="publication-venue">ISSTA 2024</span> 的 <span class="impact-note">ACM SIGSOFT 杰出论文奖</span>。</li>
+      <li><time datetime="2024-09-15">2024-09-15</time> 关于识别代码安全问题的研究获 <span class="publication-venue">ISSTA 2024</span> 的 <span class="impact-note">ACM SIGSOFT 杰出论文奖</span>。</li>
+      <li><time datetime="2024-07-24">2024-07-24</time> 团队论文获 <span class="publication-venue">Internetware 2024</span> 的 <span class="impact-note">ACM SIGSOFT 杰出论文奖</span>。</li>
+      <li><time datetime="2024-07-24">2024-07-24</time> 获 <span class="publication-venue">Internetware 2024</span> 杰出审稿人奖。</li>
+      <li><time datetime="2024-07">2024-07</time> 通过减少多余输出加速大模型代码生成的研究获 <span class="publication-venue">ISSTA 2024</span> 录用。</li>
+      <li><time datetime="2024-07">2024-07</time> 利用强化学习改进仓库级代码补全的工作 RLCoder 获 <span class="publication-venue">ICSE 2025</span> 录用。</li>
+      <li><time datetime="2024-07">2024-07</time> 关于识别 Stack Overflow 代码片段中智能合约安全问题的研究获 <span class="publication-venue">ISSTA 2024</span> 录用。</li>
+      <li><time datetime="2024-06">2024-06</time> 教学论文获 <span class="publication-venue">CCEC 2024</span> 二等奖。</li>
+      <li><time datetime="2024-02">2024-02</time> 通过分段编码与聚合检索长代码的研究获 <span class="publication-venue">COLING 2024</span> 录用。</li>
+      <li><time datetime="2024-01">2024-01</time> 关于生成代码提交消息的工作 KADEL 获 <span class="publication-venue">ACM TOSEM</span> 录用。</li>
+      <li><time datetime="2023-12">2023-12</time> 关于文件级代码摘要的工作 SparseCoder 获 <span class="publication-venue">SANER 2024</span> 录用。</li>
+      <li><time datetime="2023-12">2023-12</time> 关于增强大模型长期记忆的工作 MemoryBank 获 <span class="publication-venue">AAAI 2024</span> 录用。</li>
+      <li><time datetime="2023-07">2023-07</time> 关于恢复软件问题间关联的论文获 <span class="publication-venue">ASE 2023</span> 录用。</li>
+      <li><time datetime="2023-06">2023-06</time> 使用 ChatGPT 改进代码搜索的工作获 <span class="publication-venue">ICSME 2023</span> 录用。</li>
+      <li><time datetime="2023-05">2023-05</time> 四篇研究论文获 <span class="publication-venue">ISSTA 2023</span> 录用。</li>
       <li><time datetime="2023-05">2023-05</time> 发布大模型长期记忆研究 <a href="https://arxiv.org/abs/2305.10250">MemoryBank</a>。</li>
       <li><time datetime="2023-04">2023-04</time> 发布基础模型评测基准 <a href="https://arxiv.org/abs/2304.06364">AGIEval</a>。</li>
-      <li><time datetime="2022-12">2022-12</time> 一篇论文获 ICSE 2023 录用。</li>
-      <li><time datetime="2022-11">2022-11</time> 一篇论文获 AAAI 2023 录用。</li>
-      <li><time datetime="2022-10">2022-10</time> 一篇论文获 WSDM 2023 录用。</li>
-      <li><time datetime="2022-10">2022-10</time> 两篇论文获 EMNLP 2022 录用。</li>
-      <li><time datetime="2022-09">2022-09</time> 一篇论文获期刊 Empirical Software Engineering 录用。</li>
-      <li><time datetime="2022-05">2022-05</time> 一篇论文获 KDD 2022 应用数据科学轨道录用。</li>
-      <li><time datetime="2022-03">2022-03</time> 一篇论文获 MSR 2022 录用。</li>
-      <li><time datetime="2022-02">2022-02</time> 两篇论文获 ACL 2022 录用。</li>
-      <li><time datetime="2021-12">2021-12</time> 一篇论文获 ICSE 2022 录用。</li>
-      <li><time datetime="2021-08">2021-08</time> 论文分别获 EMNLP 2021 和 CIKM 2021 录用。</li>
-      <li><time datetime="2021-06">2021-06</time> 一篇论文获 ICSME 2021 录用。</li>
-      <li><time datetime="2020-12">2020-12</time> 一篇论文获 AAAI 2021 录用。</li>
+      <li><time datetime="2022-12">2022-12</time> 一篇论文获 <span class="publication-venue">ICSE 2023</span> 录用。</li>
+      <li><time datetime="2022-11">2022-11</time> 一篇论文获 <span class="publication-venue">AAAI 2023</span> 录用。</li>
+      <li><time datetime="2022-10">2022-10</time> 一篇论文获 <span class="publication-venue">WSDM 2023</span> 录用。</li>
+      <li><time datetime="2022-10">2022-10</time> 两篇论文获 <span class="publication-venue">EMNLP 2022</span> 录用。</li>
+      <li><time datetime="2022-09">2022-09</time> 一篇论文获期刊 <span class="publication-venue">Empirical Software Engineering</span> 录用。</li>
+      <li><time datetime="2022-05">2022-05</time> 一篇论文获 <span class="publication-venue">KDD 2022</span> 应用数据科学轨道录用。</li>
+      <li><time datetime="2022-03">2022-03</time> 一篇论文获 <span class="publication-venue">MSR 2022</span> 录用。</li>
+      <li><time datetime="2022-02">2022-02</time> 两篇论文获 <span class="publication-venue">ACL 2022</span> 录用。</li>
+      <li><time datetime="2021-12">2021-12</time> 一篇论文获 <span class="publication-venue">ICSE 2022</span> 录用。</li>
+      <li><time datetime="2021-08">2021-08</time> 论文分别获 <span class="publication-venue">EMNLP 2021</span> 和 <span class="publication-venue">CIKM 2021</span> 录用。</li>
+      <li><time datetime="2021-06">2021-06</time> 一篇论文获 <span class="publication-venue">ICSME 2021</span> 录用。</li>
+      <li><time datetime="2020-12">2020-12</time> 一篇论文获 <span class="publication-venue">AAAI 2021</span> 录用。</li>
     </ul>
   </details>
 </section>
 
 <section class="section-block" id="recruitment">
-  <h2>招生</h2>
-  <p>常年招收博士后，每年招收 1–3 名研究生（具体硕士博士数量待定）。也欢迎本科生提前加入课题组参与科研。</p>
+  <h2>招聘与招生</h2>
+  <p>常年招收<strong>博士后</strong>，每年招收 1–3 名<strong>研究生</strong>（具体硕士博士数量待定）。也欢迎<strong>本科生</strong>提前加入课题组参与科研。</p>
   <p>申请时请将简历、成绩单和感兴趣的研究问题发至 <a href="mailto:yanlin-wang@outlook.com">yanlin-wang@outlook.com</a>。</p>
 </section>
 

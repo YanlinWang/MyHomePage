@@ -1,10 +1,13 @@
 /* Typography and reading column */
 :root {
     color-scheme: light;
-    --ink: #25282b;
-    --muted: #535c63;
-    --link: #245574;
-    --rule: #d7dbdd;
+    --ink: #161b22;
+    --muted: #485461;
+    --link: #174fa5;
+    --rule: #c8d1da;
+    --theme: #163e76;
+    --area: #075c51;
+    --impact: #a02038;
     --serif: Georgia, "Songti SC", "Noto Serif CJK SC", SimSun, serif;
 }
 
@@ -38,6 +41,11 @@ body {
     line-height: 1.4;
 }
 
+.profile h1, h2 {
+    color: #101b2c;
+    font-weight: 750;
+}
+
 h1 {
     margin: 0 0 .45rem;
     font-size: clamp(1.85rem, 4vw, 2.45rem);
@@ -53,6 +61,19 @@ h2 {
 h3 {
     margin: 1.35rem 0 .35rem;
     font-size: 1.13rem;
+}
+
+.section-block > h2 {
+    position: relative;
+}
+
+.section-block > h2::after {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0;
+    bottom: -1px;
+    width: 2rem;
+    border-bottom: 3px solid var(--theme);
 }
 
 p {
@@ -155,9 +176,18 @@ a:hover, summary:hover {
     height: auto;
 }
 
-.meta, .contact, .news-list time {
+.meta, .contact {
     color: var(--muted);
     font-size: .94rem;
+}
+
+.profile .meta {
+    color: #3e4956;
+}
+
+#recruitment strong {
+    color: var(--theme);
+    font-weight: 750;
 }
 
 .site-nav .language-switch {
@@ -171,7 +201,7 @@ a:hover, summary:hover {
     --research-line: #d9dee1;
 }
 
-#research > h2 {
+#research > h2, .application-areas > h2 {
     margin-bottom: .15rem;
 }
 
@@ -200,56 +230,88 @@ a:hover, summary:hover {
 
 .direction h3 {
     margin: 0 0 .45rem;
-    font-size: 1.16rem;
-    color: #233745;
+    font-size: 1.23rem;
+    color: var(--theme);
 }
 
-.topic-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.topic-list li {
-    margin: .32rem 0 0;
-    font-size: .88rem;
+.direction-summary {
+    margin: 0 0 .35rem;
+    font-size: .95rem;
     line-height: 1.65;
 }
 
-.subtopic {
-    margin-inline-end: .24rem;
-    font-weight: 650;
-    color: #323e46;
+.direction-refs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .12rem .45rem;
+    margin: 0;
 }
 
 .short-ref {
-    display: inline-block;
     font-size: .82rem;
     line-height: 1.5;
     text-decoration: none;
-    white-space: nowrap;
 }
 
 .short-ref:hover, .short-ref:focus-visible {
     text-decoration: underline;
 }
 
-.explore {
-    display: flex;
-    flex-wrap: wrap;
+.application-area {
+    display: grid;
+    grid-template-columns: clamp(12rem, 22%, 16rem) minmax(0, 1fr);
     align-items: baseline;
-    gap: .25rem .45rem;
-    padding: .8rem 0 .1rem;
-    border-top: 1px solid var(--research-line);
+    gap: .35rem 1.5rem;
+    padding-block: .85rem;
 }
 
-.explore h3 {
-    margin: 0 .4rem 0 0;
-    font-size: 1.02rem;
+.application-area + .application-area {
+    border-top: 1px solid var(--rule);
 }
 
-.explore-name {
-    font-size: .95rem;
+.application-area h3 {
+    margin: 0;
+    font-size: 1.14rem;
+    color: var(--area);
+}
+
+.direction h3, .application-area h3 {
+    position: relative;
+    padding-inline-start: 1.55em;
+    font-weight: 750;
+}
+
+.section-marker {
+    position: absolute;
+    inset-inline-start: 0;
+}
+
+.application-area p {
+    grid-column: 2;
+    margin: 0;
+    max-width: 84ch;
+    font-size: .98rem;
+    line-height: 1.65;
+}
+
+.application-area .area-outcomes {
+    font-size: .91rem;
+}
+
+.area-outcomes a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.area-outcomes a:hover, .area-outcomes a:focus-visible {
+    text-decoration: underline;
+}
+
+.application-area h3 small {
+    display: inline-block;
+    color: var(--muted);
+    font-size: .84rem;
+    font-weight: 400;
 }
 
 /* Chronology and the complete bibliography */
@@ -260,6 +322,9 @@ a:hover, summary:hover {
 
 .news-list time {
     margin-inline-end: .6rem;
+    color: var(--theme);
+    font-size: .94rem;
+    font-weight: 650;
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
 }
@@ -296,7 +361,7 @@ details[open] > summary {
 }
 
 .publication-tabs a[aria-selected="true"] {
-    color: var(--ink);
+    color: var(--theme);
     border-color: currentColor;
 }
 
@@ -325,10 +390,13 @@ details[open] > summary {
     align-items: center;
     gap: .75rem;
     margin: 0 0 .65rem;
-    color: var(--muted);
     font-family: inherit;
     font-size: 1rem;
-    font-weight: 650;
+}
+
+.highlight-group > h3, #papers h3 {
+    color: var(--theme);
+    font-weight: 700;
 }
 
 .highlight-group > h3::after {
@@ -359,19 +427,25 @@ details[open] > summary {
 }
 
 .highlight-title a {
+    color: var(--ink);
     text-decoration: none;
 }
 
 .highlight-title a:hover,
 .highlight-title a:focus-visible {
+    color: var(--link);
     text-decoration: underline;
+}
+
+.highlight-venue, .publication-venue {
+    color: var(--theme);
+    font-weight: 750;
 }
 
 .highlight-venue {
     grid-area: 1 / 1;
     margin: 0;
-    color: var(--muted);
-    font-size: .86rem;
+    font-size: .91rem;
     line-height: 1.5;
 }
 
@@ -386,15 +460,21 @@ details[open] > summary {
 .highlight-citations {
     grid-column: 2;
     margin: .18rem 0 0;
-    font-size: .85rem;
+    font-size: .91rem;
     line-height: 1.5;
 }
 
 .highlight-award,
 .paper-award,
-.highlight-citations a {
-    color: #982f34;
-    font-weight: 650;
+.highlight-citations a,
+.impact-note {
+    color: var(--impact);
+    font-weight: 750;
+}
+
+.result-note {
+    color: var(--ink);
+    font-weight: 700;
 }
 
 .highlight-award::before,
@@ -474,8 +554,12 @@ details[open] > summary {
         margin-bottom: .35rem;
     }
 
-    .topic-list li {
-        margin-top: .42rem;
+    .application-area {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .application-area p {
+        grid-column: 1;
     }
 }
 
