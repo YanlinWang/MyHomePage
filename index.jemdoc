@@ -19,7 +19,8 @@
     <p>中山大学软件工程学院副教授、博士生导师</p>
     <p>聚焦大模型、智能体与可信人工智能，探索具备推理、记忆、工具使用和自主协作能力的新一代智能系统，应用场景为软件智能体、问答、具身智能等。</p>
     <p class="meta">本科毕业于浙江大学，在香港大学师从 <a href="https://i.cs.hku.hk/~bruno/">Bruno C. d. S. Oliveira</a> 教授，获计算机科学博士学位。2019 至 2022 年在微软工作，合作导师为<a href="https://www.microsoft.com/en-us/research/people/dongmeiz/">张冬梅</a>和<a href="https://www.microsoft.com/en-us/research/people/shihan/">韩石</a>。2022 年加入中山大学软件工程学院。</p>
-<p>邮箱: <a href="mailto:yanlin-wang@outlook.com">yanlin-wang@outlook.com</a></p>
+    <p><strong>长期联系邮箱</strong> <a href="mailto:yanlin-wang@outlook.com">yanlin-wang@outlook.com</a><br />
+      <span class="contact">学术交流、论文审稿、会议程序委员会及组织委员会邀请等，请统一使用此邮箱。</span></p>
 <p>其他：<a href="https://scholar.google.com/citations?hl=en&amp;user=xSCoImAAAAAJ">Google Scholar</a>（总引用量 9,793）　<a href="https://sse.sysu.edu.cn/teacher/329">学院主页</a>　<a href="https://dblp.org/pid/41/3458-1.html">DBLP</a>　<a href="https://orcid.org/0000-0001-7761-7269">ORCID</a></p>
 <!--
 <a href="https://dl.acm.org/profile/99658990559">ACM Digital Library</a>
@@ -184,6 +185,7 @@
 
 <section class="section-block" id="service">
   <h2>学术服务</h2>
+  <p>学术服务邀请请发至 <a href="mailto:yanlin-wang@outlook.com">yanlin-wang@outlook.com</a>。</p>
 ~~~
 #include{service-roles-zh.jemdoc}
 
